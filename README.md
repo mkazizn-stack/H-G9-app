@@ -67,3 +67,4 @@ This repository and all associated materials for the **H-G9 App (FitStreak Activ
 4. **No Warranty:** The materials are provided "as is", without warranty of any kind, express or implied.
 
 For licensing or permission inquiries, please contact the repository owner.
+[https://drive.google.com/file/d/1hI8_agLDoxX1uf_-3er5zabA-oyH8-7k/view?usp=drivesdk]
