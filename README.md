@@ -68,4 +68,4 @@ This repository and all associated materials for the **H-G9 App (FitStreak Activ
 
 For licensing or permission inquiries, please contact the repository owner.
 google drive link for demo
-https://drive.google.com/file/d/1hI8_agLDoxX1uf_-3er5zabA-oyH8-7k/view?usp=drivesdk
+https://drive.google.com/file/d/1SzZ_Cs202fkzhh_aPnIBb2t_xg_B4-bx/view?usp=drivesdk
